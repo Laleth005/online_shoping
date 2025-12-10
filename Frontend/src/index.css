@@ -1,0 +1,80 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --bg-primary: #0a0a0f;
+  --bg-secondary: #1a1a2e;
+  --text-primary: #f1f1f1;
+  --text-secondary: #a0aec0;
+  --accent-red: #8b5cf6;
+  --accent-red-hover: #7c3aed;
+  --accent-red-light: #a78bfa;
+  --accent-red-dark: #6d28d9;
+  --card-bg: rgba(26, 26, 46, 0.85);
+  --glass-bg: rgba(26, 26, 46, 0.9);
+  --navbar-glass: rgba(10, 10, 15, 0.9);
+  --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.4);
+  --shadow-md: 0 4px 16px rgba(0, 0, 0, 0.5);
+  --shadow-lg: 0 8px 32px rgba(139, 92, 246, 0.3);
+  --gradient-bg: linear-gradient(135deg, rgba(139, 92, 246, 0.15) 0%, rgba(139, 92, 246, 0.05) 100%);
+  --pattern-opacity: 0.3;
+  --border-color: rgba(139, 92, 246, 0.35);
+}
+
+body.dark-mode {
+  --bg-primary: #000000;
+  --bg-secondary: #0d0d1a;
+  --text-primary: #ffffff;
+  --text-secondary: #94a3b8;
+  --accent-red: #a78bfa;
+  --accent-red-hover: #8b5cf6;
+  --accent-red-light: #c4b5fd;
+  --accent-red-dark: #7c3aed;
+  --card-bg: rgba(13, 13, 26, 0.95);
+  --glass-bg: rgba(13, 13, 26, 0.95);
+  --navbar-glass: rgba(0, 0, 0, 0.95);
+  --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.6);
+  --shadow-md: 0 4px 16px rgba(0, 0, 0, 0.7);
+  --shadow-lg: 0 8px 32px rgba(167, 139, 250, 0.4);
+  --gradient-bg: linear-gradient(135deg, rgba(139, 92, 246, 0.2) 0%, rgba(139, 92, 246, 0.08) 100%);
+  --pattern-opacity: 0.25;
+  --border-color: rgba(139, 92, 246, 0.4);
+}
+
+body {
+  margin: 0;
+  font-family: 'Poppins', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
+  line-height: 1.6;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+#root {
+  min-height: 100vh;
+}
+button:focus,
+button:focus-visible {
+  outline: 4px auto -webkit-focus-ring-color;
+}
+
+@media (prefers-color-scheme: light) {
+  :root {
+    color: #213547;
+    background-color: #ffffff;
+  }
+  a:hover {
+    color: #747bff;
+  }
+  button {
+    background-color: #f9f9f9;
+  }
+}
